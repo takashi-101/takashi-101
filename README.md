@@ -3,10 +3,10 @@
 
 **行政・大学の現場で業務の仕組みを組み直し、定着させてきた。その経験を、外に出せない情報を守る生成AIの設計と試作に生かす。**
 
-| 測る | 守る | 見張る | 定着させる |
-|---|---|---|---|
-| AIの出力を原典と照合 | 外に出せない情報の境界 | AIエージェントの点検 | 現場の道具と引き継ぎ |
-| [local-llm-record](https://github.com/takashi-101/local-llm-record)<br>[jissoku-agent](https://github.com/takashi-101/jissoku-agent) | [fde-hybrid-router](https://github.com/takashi-101/fde-hybrid-router)<br>[pii-guard-gateway](https://github.com/takashi-101/pii-guard-gateway)<br>[readonly-mcp](https://github.com/takashi-101/readonly-mcp) | [agent-ledger](https://github.com/takashi-101/agent-ledger)<br>[mcp-tool-lock](https://github.com/takashi-101/mcp-tool-lock)<br>[agent-trace-review](https://github.com/takashi-101/agent-trace-review) | [gyomu-tanaoroshi](https://takashi-101.github.io/gyomu-tanaoroshi/)<br>[madoguchi-kaito](https://takashi-101.github.io/madoguchi-kaito/)<br>[shinsei-fubi-check](https://takashi-101.github.io/shinsei-fubi-check/)<br>[ittsukan-tool](https://takashi-101.github.io/ittsukan-tool/)<br>[fde-handover-runbook-gen](https://github.com/takashi-101/fde-handover-runbook-gen) |
+| 見極める | 測る | 守る | 見張る | 定着させる |
+|---|---|---|---|---|
+| 任せる業務と人に残す業務の切り分け | AIの出力を原典と照合 | 外に出せない情報の境界 | AIエージェントの点検 | 現場の道具と引き継ぎ |
+| [gyomu-tanaoroshi](https://takashi-101.github.io/gyomu-tanaoroshi/)<br>[ittsukan-tool](https://takashi-101.github.io/ittsukan-tool/)<br>[funding-guide](https://github.com/takashi-101/funding-guide) | [local-llm-record](https://github.com/takashi-101/local-llm-record)<br>[jissoku-agent](https://github.com/takashi-101/jissoku-agent) | [fde-hybrid-router](https://github.com/takashi-101/fde-hybrid-router)<br>[pii-guard-gateway](https://github.com/takashi-101/pii-guard-gateway)<br>[readonly-mcp](https://github.com/takashi-101/readonly-mcp) | [agent-ledger](https://github.com/takashi-101/agent-ledger)<br>[mcp-tool-lock](https://github.com/takashi-101/mcp-tool-lock)<br>[agent-trace-review](https://github.com/takashi-101/agent-trace-review) | [madoguchi-kaito](https://takashi-101.github.io/madoguchi-kaito/)<br>[shinsei-fubi-check](https://takashi-101.github.io/shinsei-fubi-check/)<br>[fde-handover-runbook-gen](https://github.com/takashi-101/fde-handover-runbook-gen) |
 
 **設計の考え方**：試行錯誤が不可能な取り返しのつかない部分だけ、最初に固める／閉域・読み取り専用・人の承認が前提／担当者が替わっても回る形で引き渡す
 
