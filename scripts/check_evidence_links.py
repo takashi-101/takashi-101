@@ -1,7 +1,7 @@
 """各リポジトリの README と経歴サイトに載せた検証URLが、いまも開けるかを確かめる。
 
 対象：このプロフィールの README がリンクしているリポジトリの README.md と、
-経歴サイト（takashi-101.github.io）の index.html・portfolio/index.html。
+経歴サイト（takashi-101.github.io）の index.html・portfolio/index.html・credentials.html。
 
 判定：
 - Credly：公開API（Open Badges）で存在を確かめ、公開一覧（badges.json）に載っているかを見る。
@@ -25,7 +25,7 @@ from pathlib import Path
 
 OWNER = "takashi-101"
 CREDLY_USER = "takashi-higuchi.2d0eec27"
-SITE_PAGES = ["index.html", "portfolio/index.html"]
+SITE_PAGES = ["index.html", "portfolio/index.html", "credentials.html"]
 UA = {"User-Agent": "evidence-link-check (GitHub Actions)"}
 ROOT = Path(__file__).resolve().parent.parent
 
