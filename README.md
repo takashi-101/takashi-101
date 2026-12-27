@@ -13,8 +13,32 @@
 [経歴サイト](https://takashi-101.github.io/)　｜　[ポートフォリオ](https://takashi-101.github.io/portfolio/)
 
 <details>
-<summary>公開しているもの（全27件）</summary>
+<summary>公開しているもの（全27件・使いやすさの★つき）</summary>
 
+★は、ITに詳しくない方にとっての使いやすさです。
+
+**★★★★★　押すだけで開き、そのまま使える**
+
+- [madoguchi-kaito](https://github.com/takashi-101/madoguchi-kaito) ［[開く](https://takashi-101.github.io/madoguchi-kaito/)］ — マニュアルや例規の原文を根拠に、窓口・庁内の問い合わせへの回答をそろえるツール
+- [gyomu-tanaoroshi](https://github.com/takashi-101/gyomu-tanaoroshi) ［[開く](https://takashi-101.github.io/gyomu-tanaoroshi/)］ — 現場の担当者が業務を棚卸しし、経験が要る業務の判断の分かれ目を事務引継ぎ記録として残すツール
+- [palantir-applied-notional-project](https://github.com/takashi-101/palantir-applied-notional-project) ［[開く](https://takashi-101.github.io/palantir-applied-notional-project/)］ — Palantir Learn の実践課題を、ブラウザだけで動く1枚のページで作った成果物（データの掃除・車両一覧・不具合の受付箱）
+
+**★★★★☆　押すだけで開く。最初に少し準備が要る**
+
+- [shinsei-fubi-check](https://github.com/takashi-101/shinsei-fubi-check) ［[開く](https://takashi-101.github.io/shinsei-fubi-check/)］ — 申請書の記載漏れ・書式の誤り・添付書類の不足を、受付の時点で確かめるツール
+- [scs-star3-selfcheck](https://github.com/takashi-101/scs-star3-selfcheck) ［[開く](https://takashi-101.github.io/scs-star3-selfcheck/)］ — SCS評価制度の★3を自分で点検し、結果を専門家の確認に回せる形で書き出すツール（外部への通信なし）
+
+**★★★☆☆　押すだけで開く。専門の言葉が多い**
+
+- [ittsukan-tool](https://github.com/takashi-101/ittsukan-tool) ［[開く](https://takashi-101.github.io/ittsukan-tool/)］ — 要件定義から定着までの7工程を1本で通して扱うツール（詰まっている工程だけでも使える）
+
+**★★☆☆☆　ダウンロードしてから開く**
+
+- [fde-checklist](https://github.com/takashi-101/fde-checklist) — 現場のネットワークに入れない前提で閉域ローカルLLMの導入を進めるチェックリスト（6フェーズ24項目）と、生成AIの配置判定ツール
+- [ai-decision-audit](https://github.com/takashi-101/ai-decision-audit) — AIへの依頼文と出力を並べ、依頼文に書かれていないのにAIが決めたことに印を付けて、採る・採らないを記録するWebツール
+- [funding-guide](https://github.com/takashi-101/funding-guide) — AI導入・人材育成に使える公的制度28件を、受給者を分けて整理し、条件付きで試算するWebアプリ
+
+**★☆☆☆☆　技術者向け（命令文を打って動かす）**
 
 - [jissoku-agent](https://github.com/takashi-101/jissoku-agent) — 業務量の実測データを分析するAIエージェント。LLMには数値を書かせず指標IDで参照させ、指標の取り違えまで検出する（LangGraph・MCP・ローカルLLM）
 - [fde-hybrid-router](https://github.com/takashi-101/fde-hybrid-router) — 機密区分で問い合わせを振り分けるルーター。個人情報を含むものはマスキングしてローカルLLM（Ollama）に送る。クラウド側は差し替え口と見本
@@ -25,20 +49,11 @@
 - [pii-guard-gateway](https://github.com/takashi-101/pii-guard-gateway) — AIへ渡す前に氏名・電話・メール・個人番号・住所・金額を目印に置き換え、改ざんに気づける監査ログを残す前処理（検出できない範囲も明記）
 - [fde-saas-webhook-bridge](https://github.com/takashi-101/fde-saas-webhook-bridge) — Webhookの汎用の受信サーバー。署名検証・二重処理の防止・再試行・DLQ（処理できなかった通知の退避先）を1コマンドのデモで確かめられる
 - [readonly-mcp](https://github.com/takashi-101/readonly-mcp) — AIに決まった文書だけを安全に読ませる、読み取り専用のMCPサーバー
-- [ittsukan-tool](https://github.com/takashi-101/ittsukan-tool) — 要件定義から定着までの7工程を1本で通して扱うツール（詰まっている工程だけでも使える）
-- [madoguchi-kaito](https://github.com/takashi-101/madoguchi-kaito) — マニュアルや例規の原文を根拠に、窓口・庁内の問い合わせへの回答をそろえるツール
-- [shinsei-fubi-check](https://github.com/takashi-101/shinsei-fubi-check) — 申請書の記載漏れ・書式の誤り・添付書類の不足を、受付の時点で確かめるツール
 - [local-llm-record](https://github.com/takashi-101/local-llm-record) — 閉域のPCでローカルLLMに規程文書を読ませ、出力を原典と1行ずつ照合した測定記録と、導入・運用のための関連ツール
 - [gennai-oss-closed-port](https://github.com/takashi-101/gennai-oss-closed-port) — デジタル庁の源内OSSとローカルLLMを、メモリ16GB・GPUなしのノートPC1台で動かした記録
-- [fde-checklist](https://github.com/takashi-101/fde-checklist) — 現場のネットワークに入れない前提で閉域ローカルLLMの導入を進めるチェックリスト（6フェーズ24項目）と、生成AIの配置判定ツール
-- [ai-decision-audit](https://github.com/takashi-101/ai-decision-audit) — AIへの依頼文と出力を並べ、依頼文に書かれていないのにAIが決めたことに印を付けて、採る・採らないを記録するWebツール
-- [gyomu-tanaoroshi](https://github.com/takashi-101/gyomu-tanaoroshi) — 現場の担当者が業務を棚卸しし、経験が要る業務の判断の分かれ目を事務引継ぎ記録として残すツール
-- [scs-star3-selfcheck](https://github.com/takashi-101/scs-star3-selfcheck) — SCS評価制度の★3を自分で点検し、結果を専門家の確認に回せる形で書き出すツール（外部への通信なし）
-- [funding-guide](https://github.com/takashi-101/funding-guide) — AI導入・人材育成に使える公的制度28件を、受給者を分けて整理し、条件付きで試算するWebアプリ
-- [palantir-applied-notional-project](https://github.com/takashi-101/palantir-applied-notional-project) — Palantir Learn の実践課題を、ブラウザだけで動く1枚のページで作った成果物（データの掃除・車両一覧・不具合の受付箱）
 - [remove-keep-marks](https://github.com/takashi-101/remove-keep-marks) — Wordの見出しの行頭に出る黒い点（■）を元の設定ごと外し、ページ最下部に取り残された見出しを検出するスクリプト
 
-**現場で使う小さな道具**
+**現場で使う小さな道具（★☆☆☆☆）**
 
 導入や運用の現場で使う確認を、1つずつ切り出した小さな部品です。どれも Python の標準ライブラリだけで動きます。
 
